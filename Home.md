@@ -21,14 +21,14 @@ MinVM also has a global ENV(_Hashtable<int, Object>_) to store Objects.
 + ex: _Exception Register_ \<Exception\>
 
 ##### internal registers
-+ pc: _Program Counter_ \<Long\>
++ pc: _Program Counter_ \<Integer\>
 + asp: _Argument Stack Pointer_ \<Integer\>
 + csp: _Call Stack Pointer_ \<Integer\>
 + esp: _Scope Stack Pointer_ \<Integer\>
 
 #### stacks
 + as: _Argument Stack_ \<Array\<Object\>\>
-+ cs: _Call Stack_ \<Array\<Long\>\>
++ cs: _Call Stack_ \<Array\<Integer\>\>
 + es: _Scope Stack_ \<Array\<Scope\>\>
 
 ## Other resources
