@@ -3,7 +3,9 @@
 OpCode|Desc
 :--|:--
 load-obj|
+load-objb|
 load-int|
+load-intb|
 load-short|
 load-true|
 load-false|
@@ -106,8 +108,11 @@ list-move|
 list-remove|
 list-len|
 scope|
+alive|
 ends|
 trace|
+userdef|
+ax-userdef|
 nop|
 brk|
 cont|
