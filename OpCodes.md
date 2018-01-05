@@ -32,9 +32,11 @@ get-result|
 find-class|
 find-method|
 find-field|
+find-static|
 index|
 move-index|
 move|
+move-static|
 move-field|
 access-to|
 del|
@@ -125,6 +127,7 @@ list-len|
 tostring|
 scope|
 alive|
+stk-len|
 ends|
 trace|
 userdef|
