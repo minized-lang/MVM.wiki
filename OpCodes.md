@@ -71,8 +71,11 @@ OpCode Name|StyleB|StyleC
 :--|:--|:--
 invoke|
 proc|
+procBx|
 yield|
+yieldBx|
 yieldAsync|
+yiedlAsyncBx|
 callback|
 
 ### API Call
