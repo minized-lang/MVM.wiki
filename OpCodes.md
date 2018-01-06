@@ -33,7 +33,7 @@ OpCode Name|StyleB|StyleC
 arrayNew|
 arrayForType|
 arrayRange|
-arrayIndex|
+arrayGet|
 arrayPut|
 arraySize|
 arrayLen|
@@ -209,9 +209,8 @@ tableNewType|
 tableNewTypeType|
 tableStrIdxNew|
 tableStrIdx|
-tableAdd|
-tableIdx|
-tableIdxObj|
+tableGet|
+tableGetObj|
 tablePut|
 tableDel|
 tableHasKey|
@@ -224,7 +223,7 @@ OpCode Name|StyleB|StyleC
 :--|:--|:--
 stringNew|
 stringInclude|
-stringIdx|
+stringGet|
 stringCat|
 stringPut|
 stringGsub|
@@ -238,7 +237,7 @@ OpCode Name|StyleB|StyleC
 :--|:--|:--
 listNew|
 listNewType|
-listIdx|
+listGet|
 listPut|
 listDel|
 listLen|
