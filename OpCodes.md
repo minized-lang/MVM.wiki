@@ -1,157 +1,244 @@
 # MinVM Supported Operations
 
-OpCode|Desc
-:--|:--
-load-object|
-load-object-bx|
-load-int|
-load-int-bx|
-load-short|
-load-short-bx|
-load-long|
-load-long-bx|
-load-double|
-load-double-bx|
-load-byte|
-load-byte-bx|
-load-float|
-load-float-bx|
-load-true|
-load-true-bx|
-load-false|
-load-false-bx|
-load-char|
-load-char-bx|
-new-array|
-range|
-new-object|
-protected-new-obj|
-load-nil|
-rescue-call|
-call|
-static-call|
-rstatic-call|
-ax-call|
-rax-call|
-gets|
-get-m|
-get-err|
-get-result|
-find-class|
-find-method|
-find-field|
-find-static|
-index|
-move-index|
-move|
-move-static|
-move-field|
-access-to|
-del|
-del-err|
-warn|
-raise|
-raise-if|
-leave|
-jump|
-jump-if|
-jump-ifnot|
-jump-iferr|
-goto|
-goto-if|
-goto-ifnot|
-goto-iferr|
-ret|
-ret-nil|
-ret-int|
-sleep|
-get-input|
-puts|
-impl|
+> MinVM is a register-based High Level Language VM
+
+### Loading Data
+OpCode Name|StyleB|StyleC
+:--|:--|:--
+loadObject|
+loadObjectBx|
+loadInt|
+loadIntBx|
+loadShort|
+loadShortBx|
+loadLong|
+loadLongBx|
+loadDouble|
+loadDoubleBx|
+loadByte|
+loadByteBx|
+loadFloat|
+loadFloatBx|
+loadTrue|
+loadTrueBx|
+loadFalse|
+loadFalseBx|
+loadChar|
+loadCharBx|
+loadNull|
+
+### Array Data Type
+OpCode Name|StyleB|StyleC
+:--|:--|:--
+arrayNew|
+arrayForType|
+arrayRange|
+arrayIndex|
+arrayPut|
+arraySize|
+arrayLen|
+
+### Java Constructor
+OpCode Name|StyleB|StyleC
+:--|:--|:--
+newObject|
+protNewObject|
+
+### Useful Functions
+OpCode Name|StyleB|StyleC
+:--|:--|:--
+getStdin|
+putStdout|
+putStderr|
+toString|
+
+### Global Table Scoping
+OpCode Name|StyleB|StyleC
+:--|:--|:--
+scope|
+scopeKeep|
+scopeEnd|
+
+### User-defined External Function Call
+OpCode Name|StyleB|StyleC
+:--|:--|:--
+trace|
+userDef|
+userDefAx|
+
+### Procdure/Threading API
+OpCode Name|StyleB|StyleC
+:--|:--|:--
+invoke|
 proc|
 yield|
-yield-async|
+yieldAsync|
 callback|
-calc-add|
-calc-sub|
-calc-div|
-calc-pwr|
-calc-rem|
-calc-neg|
-calc-and|
-calc-or|
-calc-not|
-calc-xor|
-op-band|
-op-bor|
-op-bnot|
-op-bxor|
-op-shl|
-op-shr|
-op-convert|
-len|
-op-inc|
-op-nullQ|
-op-nonnullQ|
-op-is-aQ|
-op-eq|
-op-refeq|
-op-eqz|
-op-ne|
-op-nez|
-op-gt|
-op-gtz|
-op-lt|
-op-ltz|
-op-ge|
-op-gez|
-op-le|
-op-lez|
-invoke|
-push|
-push-int|
-pop|
-pop-int|
-swap|
-move-b|
-move-a|
-get-b|
-new-tbl|
-new-tblsidx|
-tbl-add|
-tbl-idx|
-tbl-idxobj|
-tbl-move|
-tbl-del|
-tbl-haskeyQ|
-tbl-hasvalQ|
-tbl-find|
-tbl-len|
-new-str|
-str-includeQ|
-str-idx|
-str-cat|
-str-move|
-str-gsub|
-str-glob|
-str-starts-withQ|
-str-ends-withQ|
-str-len|
-list-new|
-list-idx|
-list-move|
-list-del|
-list-len|
-tostring|
-scope|
-alive|
-stk-len|
-astk-len|
-ends|
-trace|
-userdef|
-ax-userdef|
+
+### API Call
+OpCode Name|StyleB|StyleC
+:--|:--|:--
+call|
+rescueCall|
+callAx|
+rescueCallAx|
+staticCall|
+rescueStaticCall|
+implement|
+accessTo|
+
+### Get External Data
+OpCode Name|StyleB|StyleC
+:--|:--|:--
+get|
+getMeta|
+getError|
+getResult|
+getClass|
+getMethod|
+getField|
+getStatic|
+
+### Set External Data
+OpCode Name|StyleB|StyleC
+:--|:--|:--
+put|
+putMeta|
+putField|
+putStatic|
+
+### And Delete...
+OpCode Name|StyleB|StyleC
+:--|:--|:--
+del|
+delError|
+delResult|
+
+### Control Flow
+OpCode Name|StyleB|StyleC
+:--|:--|:--
+raise|
+raiseIf|
+raiseIfNot|
+jump|
+jumpIf|
+jumpIfNot|
+jumpIfError|
+goto|
+gotoIf|
+gotoIfNot|
+gotoIfError|
+return|
+returnIf|
+returnNull|
+returnInt|
+leave|
 nop|
-dup|
-brk|
-cont|
+hereBreak|
+hereContinue|
+sleep|
+
+### Calculating
+OpCode Name|StyleB|StyleC
+:--|:--|:--
+calcAdd|
+calcSub|
+calcMul|
+calcDiv|
+calcPwr|
+calcRem|
+calcNeg|
+calcAnd|
+calcOr|
+calcNot|
+calcXor|
+calcBitAnd|
+calcBitOr|
+calcBitNot|
+calcBitXor|
+calcShl|
+calcShr|
+
+### Misc Operations
+OpCode Name|StyleB|StyleC
+:--|:--|:--
+opConvert|
+opWarn|
+opInc|
+opIsNll|
+opIsNonNull|
+opInstanceOf|
+opEq|
+opRefEq|
+opEqZero|
+opNotEq|
+opNotEqZero|
+opGt|
+opGtZero|
+opLt|
+opLtZero|
+opGe|
+opGeZero|
+opLe|
+opLeZero|
+
+### VM Stack
+OpCode Name|StyleB|StyleC
+:--|:--|:--
+stackPush|
+stackPushInt|
+stackPop|
+stackDup|
+stackSize|
+stackLen|
+stackLenOp|
+
+### Dealing with two registers
+OpCode Name|StyleB|StyleC
+:--|:--|:--
+swap|
+putB|
+putA|
+getB|
+
+### Table Data Type
+OpCode Name|StyleB|StyleC
+:--|:--|:--
+tableNew|
+tableNewType|
+tableNewTypeType|
+tableStrIdxNew|
+tableStrIdx|
+tableAdd|
+tableIdx|
+tableIdxObj|
+tablePut|
+tableDel|
+tableHasKey|
+tableHasVal|
+tableFind|
+tableLen|
+
+### And String...
+OpCode Name|StyleB|StyleC
+:--|:--|:--
+stringNew|
+stringInclude|
+stringIdx|
+stringCat|
+stringPut|
+stringGsub|
+stringGlob|
+stringStartsWith|
+stringEndsWith|
+stringLen|
+
+### And List...
+OpCode Name|StyleB|StyleC
+:--|:--|:--
+listNew|
+listNewType|
+listIdx|
+listPut|
+listDel|
+listLen|
