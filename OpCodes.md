@@ -3,8 +3,8 @@
 > MinVM is a register-based High Level Language VM
 
 ### Loading Data
-OpCode Name|StyleB|StyleC
-:--|:--|:--
+OpCode Name|StyleB|StyleC|Desc
+:--|:--|:--|:--
 loadObject|
 loadObjectBx|
 loadInt|
@@ -56,7 +56,7 @@ toString|
 OpCode Name|StyleB|StyleC
 :--|:--|:--
 scope|
-scopeKeep|
+scopeDel|
 scopeEnd|
 
 ### User-defined External Function Call
@@ -70,6 +70,7 @@ userDefAx|
 OpCode Name|StyleB|StyleC
 :--|:--|:--
 invoke|
+cxInvoke|
 proc|
 procBx|
 yield|
@@ -190,6 +191,8 @@ OpCode Name|StyleB|StyleC
 :--|:--|:--
 stackPush|
 stackPushInt|
+stackPushCtx|
+stackPopCtx|
 stackPop|
 stackDup|
 stackSize|
@@ -199,10 +202,12 @@ stackLenOp|
 ### Dealing with two registers
 OpCode Name|StyleB|StyleC
 :--|:--|:--
-swap|
+swapAB|
+swapAC|
 putB|
-putA|
 getB|
+putC|
+getC|
 
 ### Table Data Type
 OpCode Name|StyleB|StyleC
@@ -213,13 +218,18 @@ tableNewTypeType|
 tableStrIdxNew|
 tableStrIdx|
 tableGet|
+tableGetCx|
+tableGetCxToBx|
 tableGetObj|
 tablePut|
+tablePutCx|
 tableDel|
 tableHasKey|
+tableHasKeyCx|
 tableHasVal|
 tableFind|
 tableLen|
+tableLenCx|
 
 ### And String...
 OpCode Name|StyleB|StyleC
