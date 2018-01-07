@@ -1,4 +1,4 @@
-# Min Virtual Machine Specification ![VM Language](https://img.shields.io/badge/VM_Language-Java-brown.svg?style=flat-square)
+# Min Virtual Machine Specification ![VM Language](https://img.shields.io/badge/Platform-Java-brown.svg?style=flat-square)
 
 MinVM is a [Virtual Machine](https://en.wikipedia.org/wiki/Virtual_machine) for [Min Programming Language](https://github.com/minized-lang) (which is still developing now)
 
@@ -17,6 +17,7 @@ MinVM also has a global ENV(_Hashtable<int, Object>_) to store Objects.
 #### registers
 + ax: _A Register_ \<Object\>
 + bx: _B Register_ \<Object\>
++ cx: _C Register_ \<Object\>
 + rx: _FFI Call Result Register_ \<Object\>
 + ex: _Exception Register_ \<Exception\>
 
