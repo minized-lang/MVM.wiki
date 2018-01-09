@@ -16,9 +16,10 @@ Min is a tiny VM based language with syntax like Ruby, runtime size like Lua, hi
 
 > Excited ~~no~~ Optimization
 ## Compilers
++ Misc (Scheme to MinVM ASM Compiler) in Java
 + EMMC (Embedded Minized Min Compiler) in Java
-+ MMC (MetaCity Compiler) in Min
-+ Mice (Lice to MinVM ASM Compiler) in Min
++ MCC (MetaCity Compiler) in Min
++ Mice (Lice to Min Compiler) in Min
 + MinVM AOT (compile to JVM Bytecode) in Java
 
 > Excited Min Leafs(Packages) 🌝 
