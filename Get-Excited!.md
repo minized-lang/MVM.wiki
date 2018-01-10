@@ -30,3 +30,15 @@ Min is a tiny VM based language with syntax like Ruby, runtime size like Lua, hi
 + MetaCity - Min Compiler written in Min
 + Mice - Naive Lice Compiler
 + Drone - Android API Binding
+
+## Excited Knowledge++ Books 🌝 
++ Min Primer
++ Advanced Min Hacker 🌚 
++ Inside Min
+
+## Excited DevTools
++ Visual MinVM
++ Command-line debugger (in min)
++ Graphical Debugger (in Java with Swing)
++ MinLint
++ Mint PM CLI
