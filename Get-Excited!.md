@@ -22,6 +22,10 @@ Min is a tiny VM based language with syntax like Ruby, runtime size like Lua, hi
 + Mice (Lice to Min Compiler) in Min
 + MinVM AOT (compile to JVM Bytecode) in Java
 
+## Transpilers
++ to Ruby
++ to Lua
+
 > Excited Min Leafs(Packages) 🌝 
 ## Community Projects
 + std - Min Standard Library
@@ -42,3 +46,6 @@ Min is a tiny VM based language with syntax like Ruby, runtime size like Lua, hi
 + Graphical Debugger (in Java with Swing)
 + MinLint
 + Mint PM CLI
++ Android IDE
++ Syntax highlighting support for editors
++ DroneBlocks (with Debugger)
