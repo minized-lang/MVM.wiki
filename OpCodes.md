@@ -1,4 +1,4 @@
-# MinVM Supported Operations
+# MinVM Supported Operations ![instructions](https://img.shields.io/badge/Instructions-181-brown.svg?style=flat-square)
 
 > MinVM is a register-based High Level Language VM
 
@@ -26,6 +26,7 @@ loadFalseBx|
 loadChar|
 loadCharBx|
 loadNull|
+loadNullBx|
 
 ### Array Data Type
 OpCode Name|StyleB|StyleC
@@ -57,6 +58,7 @@ OpCode Name|StyleB|StyleC
 :--|:--|:--
 scope|
 scopeDel|
+scopeKeep|
 scopeEnd|
 
 ### User-defined External Function Call
@@ -64,7 +66,7 @@ OpCode Name|StyleB|StyleC
 :--|:--|:--
 trace|
 userDef|
-userDefAx|
+axUserDef|
 
 ### Procdure/Threading API
 OpCode Name|StyleB|StyleC
@@ -83,13 +85,15 @@ callback|
 OpCode Name|StyleB|StyleC
 :--|:--|:--
 call|
+axCall|
 rescueCall|
-callAx|
-rescueCallAx|
+axRescueCall|
 staticCall|
+axStaticCall|
 rescueStaticCall|
+axRescueStaticCall|
 implement|
-accessTo|
+accessCtrl|
 
 ### Get External Data
 OpCode Name|StyleB|StyleC
@@ -240,7 +244,6 @@ stringGet|
 stringCat|
 stringPut|
 stringGsub|
-stringGlob|
 stringStartsWith|
 stringEndsWith|
 stringLen|
