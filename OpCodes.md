@@ -53,13 +53,15 @@ putStdout|
 putStderr|
 toString|
 
-### Global Table Scoping
+### Control Frame
 OpCode Name|StyleB|StyleC
 :--|:--|:--
 scope|
 scopeDel|
 scopeKeep|
 scopeEnd|
+throw|
+unwind|
 
 ### User-defined External Function Call
 OpCode Name|StyleB|StyleC
@@ -142,8 +144,6 @@ returnNull|
 returnInt|
 leave|
 nop|
-hereBreak|
-hereContinue|
 sleep|
 
 ### Calculating
